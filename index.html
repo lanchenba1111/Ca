@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body{
+            background-color: gray;
+
+        }
+        .container{
+            background-color: rgba(0, 0, 0, 0.651);
+          width: 300px;
+          border-radius: 10px;
+          margin-left: 10px;
+          height: 450px;
+          margin-top: 50px;
+          display: flex;
+          flex-direction: column;
+        }
+        
+        
+        .container button:active{
+          background-color: rgba(0, 0, 0, 0.13);
+          color: white;
+        }
+        .answer button{
+            border: none;
+            margin-left: 25px;
+          background-color: rgba(0, 0, 0, 0.527);
+          color: #f5f5f5;
+        margin-right: 10px;
+        width: 250px;
+        margin-top: 20px;
+         border-radius: 10px;
+        }
+       .answer .user-input{
+       text-align: end;
+       margin-right: 5px;
+       font-weight: bold;
+       font-size: 50px;
+      }
+      .solution button{
+        width: 50px;
+        height: 50px;
+       margin-left: 15px;
+       border-radius: 10px;
+       margin-top: 20px;
+       color: white;
+       border: none;
+      }
+      .solution .delta{
+        background-color: #f5f5f521;
+        font-weight: bold;
+        font-size: 20px;
+      }
+      .solution .numbers{
+        font-weight: bold;
+        font-size: 20px;
+        background-color: rgba(0, 0, 255, 0.356);
+      }
+      .solution .zero{
+        background-color: rgba(0, 0, 255, 0.356);
+        width: 120px;
+         font-weight: bold;
+        font-size: 20px;
+      }
+      .solution .delta2{
+        background-color: aqua;
+         font-weight: bold;
+        font-size: 20px;
+      }
+    </style>
+</head>
+<body>
+    <div class="container">
+<div class="answer">
+<button class="user-input">0</button>
+</div>
+<div class="solution">
+<button class="delta">AC</button>
+<button class="delta">DEL</button>
+<button class="delta">%</button>
+<button class="delta2">/</button>
+<button class="numbers">7</button>
+<button class="numbers">8</button>
+<button class="numbers">9</button>
+<button class="delta2">*</button>
+<button class="numbers">4</button>
+<button class="numbers">5</button>
+<button class="numbers">6</button>
+<button class="delta2">-</button>
+<button class="numbers">1</button>
+<button class="numbers">2</button>
+<button class="numbers">3</button>
+<button class="delta2">+</button>
+<button class="zero">0</button>
+<button class="numbers">.</button>
+<button class="delta2">=</button>
+
+
+
+</div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
